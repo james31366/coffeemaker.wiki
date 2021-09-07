@@ -18,6 +18,6 @@
 |  TC14  |             testCheckInventory              | Test the check inventory function in the normal way to use it                                                        |   Yes   |
 |  TC15  |            testPurchaseBeverage             | Test the make coffee function in the normal way                                                                      |   Yes   |
 |  TC16  |      testPurchaseBeverageWithInventory      | Test the make coffee function and check the inventory that ingredient is reduce after making coffee                  |   No    |
-|  TC17  |     testPurchaseBeverageWithNullRecipe      | Test the make coffee fucntion with the null recipe in recipeToPurchase                                               |   No    |
-|  TC18  | testPurchaseBeverageWithNotEnoughIngredient | Test the make coffee fucntion that recipe is consume more ingredient than the inventory                              |   Yes   |
+|  TC17  |     testPurchaseBeverageWithNullRecipe      | Test the make coffee function with the null recipe in recipeToPurchase                                               |   No    |
+|  TC18  | testPurchaseBeverageWithNotEnoughIngredient | Test the make coffee fucnction that recipe is consumed more ingredient than the inventory                              |   Yes   |
 |  TC19  |   testPurchaseBeverageWithNotEnoughMoney    | Test the make coffee function that customer not have enough money to buy the coffee                                  |   Yes   |
